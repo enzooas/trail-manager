@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minhas Trilhas</string>
+    <string name="subtitulo">Registre e reveja seus percursos</string>
+    <string name="titulo_configuracao">Configuração</string>
+    <string name="titulo_registrar">Registrar trilha</string>
+    <string name="titulo_consultar">Consultar trilhas</string>
+    <string name="titulo_visualizar">Visualizar trilha</string>
+
+    <string name="tipo_mapa">Tipo de mapa</string>
+    <string name="vetorial">Vetorial</string>
+    <string name="satelite">Satélite</string>
+    <string name="navegacao">Forma de navegação</string>
+    <string name="north_up">North Up (norte sempre para cima)</string>
+    <string name="course_up">Course Up (rumo sempre para cima)</string>
+    <string name="salvo_automaticamente">As escolhas são salvas automaticamente.</string>
+
+    <string name="velocidade">Velocidade</string>
+    <string name="velocidade_maxima">Máxima</string>
+    <string name="tempo">Tempo</string>
+    <string name="distancia">Distância</string>
+    <string name="iniciar">Iniciar trilha</string>
+    <string name="parar">Parar e salvar</string>
+    <string name="salvar_trilha">Nome da trilha</string>
+    <string name="nome_padrao">Trilha %1$s</string>
+    <string name="salvar">Salvar</string>
+    <string name="descartar">Descartar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="trilha_salva">Trilha salva</string>
+    <string name="trilha_curta">Percurso curto demais: nada foi salvo.</string>
+    <string name="aguarde_mapa">Aguarde o mapa carregar e conceda a localização.</string>
+    <string name="permissao_negada">É preciso permitir a localização precisa.</string>
+    <string name="gps_desligado">O GPS está desligado. Deseja ligá-lo?</string>
+    <string name="abrir_ajustes">Abrir ajustes</string>
+    <string name="sair_gravando">Há uma gravação em andamento. Sair e descartar?</string>
+    <string name="sair">Sair</string>
+    <string name="continuar_gravando">Continuar gravando</string>
+
+    <string name="nenhuma_trilha">Nenhuma trilha registrada.</string>
+    <string name="apagar_periodo">Apagar período</string>
+    <string name="apagar_todas">Apagar todas</string>
+    <string name="consultar_no_mapa">Consultar no mapa</string>
+    <string name="editar_nome">Editar nome</string>
+    <string name="apagar">Apagar</string>
+    <string name="nome_vazio">O nome não pode ficar vazio.</string>
+    <string name="confirmar_apagar">Apagar a trilha \"%1$s\"?</string>
+    <string name="confirmar_apagar_todas">Apagar TODAS as trilhas?</string>
+    <string name="confirmar_apagar_periodo">Apagar as trilhas de %1$s a %2$s?</string>
+    <string name="data_inicial">Usar como início</string>
+    <string name="data_final">Usar como fim</string>
+    <string name="periodo_invalido">A data final é anterior à inicial.</string>
+    <string name="trilhas_apagadas">Trilhas apagadas: %1$d</string>
+    <string name="resumo_item">%1$s  •  %2$s</string>
+
+    <string name="trilha_nao_encontrada">Trilha não encontrada.</string>
+    <string name="info_inicio">Início: %1$s</string>
+    <string name="info_vel_media">Velocidade média: %1$s</string>
+    <string name="info_vel_maxima">Velocidade máxima: %1$s</string>
+    <string name="info_distancia">Distância total: %1$s</string>
+    <string name="info_duracao">Duração: %1$s</string>
+    <string name="marcador_inicio">Início</string>
+    <string name="marcador_fim">Fim</string>
+</resources>

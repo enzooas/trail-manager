@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- COLE AQUI a chave do "Maps SDK for Android" (veja o LEIAME.md) -->
+    <string name="google_maps_key" translatable="false">COLE_SUA_CHAVE_AQUI</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/mapa"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Painel sobreposto ao mapa -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/painel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardBackgroundColor="@color/painel"
+        app:cardCornerRadius="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/txtInicio"
+                style="@style/Info" />
+            <TextView
+                android:id="@+id/txtVelMedia"
+                style="@style/Info" />
+            <TextView
+                android:id="@+id/txtVelMaxima"
+                style="@style/Info" />
+            <TextView
+                android:id="@+id/txtDistanciaTotal"
+                style="@style/Info" />
+            <TextView
+                android:id="@+id/txtDuracao"
+                style="@style/Info" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

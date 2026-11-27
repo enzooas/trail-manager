@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde">#2E7D32</color>
+    <color name="verde_escuro">#1B5E20</color>
+    <color name="laranja">#E65100</color>
+    <color name="fundo">#F4F6F2</color>
+    <color name="painel">#F2FFFFFF</color>
+    <color name="texto">#1F2A1F</color>
+    <color name="texto_fraco">#5F6B5F</color>
+</resources>

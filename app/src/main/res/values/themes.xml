@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Trilhas" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorPrimaryVariant">@color/verde_escuro</item>
+        <item name="colorSecondary">@color/laranja</item>
+        <item name="android:windowBackground">@color/fundo</item>
+    </style>
+
+    <style name="Rotulo">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/texto_fraco</item>
+    </style>
+
+    <style name="Valor">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="Info">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/texto</item>
+    </style>
+</resources>

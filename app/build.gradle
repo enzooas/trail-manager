@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.trilhas'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "br.com.trilhas"
+        minSdk 17            // exigido pelo enunciado
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true // necessário porque o minSdk é menor que 21
+        vectorDrawables.useSupportLibrary = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Versões escolhidas por ainda aceitarem minSdk 17. Não atualize.
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'com.google.android.gms:play-services-maps:17.0.1'
+    implementation 'com.google.android.gms:play-services-location:18.0.0'
+}
