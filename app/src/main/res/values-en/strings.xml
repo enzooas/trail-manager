@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Trails</string>
+    <string name="subtitulo">Record and revisit your routes</string>
+    <string name="titulo_configuracao">Settings</string>
+    <string name="titulo_registrar">Record trail</string>
+    <string name="titulo_consultar">Browse trails</string>
+    <string name="titulo_visualizar">View trail</string>
+
+    <string name="tipo_mapa">Map type</string>
+    <string name="vetorial">Vector</string>
+    <string name="satelite">Satellite</string>
+    <string name="navegacao">Navigation mode</string>
+    <string name="north_up">North Up (north always on top)</string>
+    <string name="course_up">Course Up (heading always on top)</string>
+    <string name="salvo_automaticamente">Your choices are saved automatically.</string>
+
+    <string name="velocidade">Speed</string>
+    <string name="velocidade_maxima">Max</string>
+    <string name="tempo">Time</string>
+    <string name="distancia">Distance</string>
+    <string name="iniciar">Start trail</string>
+    <string name="parar">Stop and save</string>
+    <string name="salvar_trilha">Trail name</string>
+    <string name="nome_padrao">Trail %1$s</string>
+    <string name="salvar">Save</string>
+    <string name="descartar">Discard</string>
+    <string name="cancelar">Cancel</string>
+    <string name="trilha_salva">Trail saved</string>
+    <string name="trilha_curta">Route too short: nothing was saved.</string>
+    <string name="aguarde_mapa">Wait for the map to load and allow location access.</string>
+    <string name="permissao_negada">Precise location permission is required.</string>
+    <string name="gps_desligado">GPS is off. Turn it on?</string>
+    <string name="abrir_ajustes">Open settings</string>
+    <string name="sair_gravando">A recording is in progress. Leave and discard it?</string>
+    <string name="sair">Leave</string>
+    <string name="continuar_gravando">Keep recording</string>
+
+    <string name="nenhuma_trilha">No trails recorded.</string>
+    <string name="apagar_periodo">Delete period</string>
+    <string name="apagar_todas">Delete all</string>
+    <string name="consultar_no_mapa">View on map</string>
+    <string name="editar_nome">Edit name</string>
+    <string name="apagar">Delete</string>
+    <string name="nome_vazio">The name cannot be empty.</string>
+    <string name="confirmar_apagar">Delete the trail \"%1$s\"?</string>
+    <string name="confirmar_apagar_todas">Delete ALL trails?</string>
+    <string name="confirmar_apagar_periodo">Delete trails from %1$s to %2$s?</string>
+    <string name="data_inicial">Use as start</string>
+    <string name="data_final">Use as end</string>
+    <string name="periodo_invalido">The end date is before the start date.</string>
+    <string name="trilhas_apagadas">Trails deleted: %1$d</string>
+    <string name="resumo_item">%1$s  •  %2$s</string>
+
+    <string name="trilha_nao_encontrada">Trail not found.</string>
+    <string name="info_inicio">Start: %1$s</string>
+    <string name="info_vel_media">Average speed: %1$s</string>
+    <string name="info_vel_maxima">Max speed: %1$s</string>
+    <string name="info_distancia">Total distance: %1$s</string>
+    <string name="info_duracao">Duration: %1$s</string>
+    <string name="marcador_inicio">Start</string>
+    <string name="marcador_fim">End</string>
+</resources>
